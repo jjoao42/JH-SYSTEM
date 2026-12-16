@@ -1,46 +1,35 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#08090c">
-<title>JH SYSTEM // SIMULAÇÃO</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#08090c">
+<title>JH SYSTEM // TERMINAL</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Inter:wght@400;500;600;700&display=swap');
-:root{color-scheme:dark;--red:#ff3038;--green:#65ff9a;--muted:#8b929f}
+:root{color-scheme:dark;--red:#ff3038;--green:#65ff9a}
 *{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -20%,#29202a 0,#0a0b0f 48%,#050608 100%);color:#f5f6f8;font-family:Inter,system-ui,sans-serif;display:grid;place-items:center;padding:22px}
-main{width:min(760px,100%);border:1px solid #34343d;background:#0b0d12eF;box-shadow:0 25px 100px #000b;border-radius:18px;overflow:hidden}
+main{width:min(760px,100%);border:1px solid #34343d;background:#0b0d12ef;box-shadow:0 25px 100px #000b;border-radius:18px;overflow:hidden}
 .top{display:flex;align-items:center;justify-content:space-between;padding:15px 19px;border-bottom:1px solid #292b33;background:#11131a}.brand{font:700 13px Orbitron;letter-spacing:2px}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--red);margin-right:9px;box-shadow:0 0 12px var(--red)}.tag{font-size:10px;color:#ff9da1;border:1px solid #79343a;padding:6px 9px;border-radius:30px;letter-spacing:1px}
 .content{padding:clamp(22px,5vw,42px)}.eyebrow{font:500 11px Orbitron;color:var(--red);letter-spacing:3px}.title{font:800 clamp(27px,6vw,45px) Orbitron;line-height:1.15;margin:13px 0}.sub{color:#aeb4c0;line-height:1.6;font-size:14px}
-.terminal{margin:26px 0 18px;border:1px solid #303640;background:#05070a;border-radius:12px;overflow:hidden}.termhead{padding:10px 14px;border-bottom:1px solid #252a32;color:#9aa3b2;font-size:11px;display:flex;justify-content:space-between}.screen{padding:17px;min-height:190px;font:12px/1.9 ui-monospace,SFMono-Regular,Consolas,monospace;color:var(--green);white-space:pre-wrap;overflow-wrap:anywhere}.line:before{content:'>';color:var(--red);margin-right:9px}.cursor{display:inline-block;width:7px;height:14px;background:var(--green);vertical-align:middle;animation:blink .8s steps(2) infinite}@keyframes blink{50%{opacity:0}}
-.actions{display:flex;gap:10px;flex-wrap:wrap}button{border:0;border-radius:9px;padding:13px 17px;font-weight:700;cursor:pointer;background:var(--red);color:white}button:disabled{opacity:.5;cursor:default}.secondary{background:#20232b;border:1px solid #3b404b;color:#e4e7ed}
-.notice{margin-top:20px;padding:13px 15px;border-left:3px solid #e0a43a;background:#201b12;color:#d7c6a2;font-size:12px;line-height:1.5}.reveal{display:none;text-align:center;padding:23px 12px}.reveal h2{font:800 clamp(25px,6vw,40px) Orbitron;color:var(--red);margin:5px 0 12px}.reveal p{color:#c6cbd4;line-height:1.6}.foot{text-align:center;padding:0 20px 20px;color:#646c79;font-size:10px;letter-spacing:1px}
-</style>
-</head>
-<body>
-<main>
- <div class="top"><div class="brand"><span class="dot"></span>JH SYSTEM</div><div class="tag">SIMULAÇÃO LOCAL</div></div>
- <section class="content" id="app">
-  <div class="eyebrow">SECURITY CONSOLE // DEMO</div>
-  <h1 class="title">ACESSO AO<br>TERMINAL</h1>
-  <p class="sub">Uma experiência temática de terminal hacker. Aperte o botão para iniciar a sequência de animação.</p>
-  <div class="terminal"><div class="termhead"><span>jh_terminal.exe</span><span>DEMO MODE</span></div><div class="screen" id="screen"><span class="line">Sistema de demonstração pronto.</span>
-<span class="line">Nenhum dispositivo está sendo acessado.</span>
-<span class="line">Aguardando comando...</span></div></div>
-  <div class="actions"><button id="start">INICIAR SIMULAÇÃO</button><button class="secondary" id="reset">REINICIAR</button></div>
-  <div class="notice">Aviso: isto é só uma pegadinha visual. Não invade aparelhos, não acessa contas, não coleta dados e não envia nada para nenhum servidor.</div>
- </section>
- <section class="reveal" id="reveal"><div class="eyebrow">JH SYSTEM // RESULTADO</div><h2>VOCÊ CAIU! 😂</h2><p>Relaxa! Era só uma simulação hacker feita pelo JH Maker.<br>Ninguém foi hackeado. Seus dados continuam seguros.</p><button id="again">RODAR DE NOVO</button></section>
- <div class="foot">JH MAKER • PROJETO DE BRINCADEIRA • SEM INVASÃO</div>
-</main>
+.terminal{margin:26px 0 18px;border:1px solid #303640;background:#05070a;border-radius:12px;overflow:hidden}.termhead{padding:10px 14px;border-bottom:1px solid #252a32;color:#9aa3b2;font-size:11px;display:flex;justify-content:space-between}.screen{padding:17px;min-height:190px;font:12px/1.9 ui-monospace,Consolas,monospace;color:var(--green);white-space:pre-wrap;overflow-wrap:anywhere}.line:before{content:'>';color:var(--red);margin-right:9px}
+.actions{display:flex;gap:10px;flex-wrap:wrap}button{border:0;border-radius:9px;padding:13px 17px;font-weight:700;cursor:pointer;background:var(--red);color:white}.secondary{background:#20232b;border:1px solid #3b404b;color:#e4e7ed}
+.notice{margin-top:20px;padding:13px 15px;border-left:3px solid #e0a43a;background:#201b12;color:#d7c6a2;font-size:12px;line-height:1.5}.foot{text-align:center;padding:0 20px 20px;color:#646c79;font-size:10px;letter-spacing:1px}
+</style></head><body><main>
+<div class="top"><div class="brand"><span class="dot"></span>JH SYSTEM</div><div class="tag">TERMINAL // DEMO</div></div>
+<section class="content" id="app">
+<div class="eyebrow">SECURITY CONSOLE // LIVE SIMULATION</div><h1 class="title">ACESSO AO<br>TERMINAL</h1>
+<p class="sub">Inicie a sequência para ativar os efeitos sonoros e a voz do terminal.</p>
+<div class="terminal"><div class="termhead"><span>jh_terminal.exe</span><span id="status">AGUARDANDO</span></div><div class="screen" id="screen"><div class="line">Sistema de demonstração pronto.</div><div class="line">Aguardando comando...</div></div></div>
+<div class="actions"><button id="start">INICIAR SIMULAÇÃO</button><button class="secondary" id="reset">REINICIAR</button></div>
+<div class="notice">Pegadinha fictícia: nenhum aparelho ou conta é acessado. O áudio é apenas uma voz sintetizada pelo navegador.</div>
+</section><div class="foot">JH MAKER • EFEITOS FICTÍCIOS • SEM INVASÃO</div></main>
 <script>
-const screen=document.getElementById('screen'), start=document.getElementById('start'), reset=document.getElementById('reset'), app=document.getElementById('app'), reveal=document.getElementById('reveal');
-const lines=['Inicializando interface visual...','Carregando módulos fictícios [OK]','Verificando conexão de demonstração [OK]','Executando sequência de efeitos...','Analisando pixels da tela...','Quase pronto...','Processo concluído.'];
-let timer=[];
-function clearTimers(){timer.forEach(clearTimeout);timer=[]}
-function run(){clearTimers();reveal.style.display='none';app.style.display='block';start.disabled=true;screen.textContent='';lines.forEach((line,i)=>timer.push(setTimeout(()=>{const row=document.createElement('div');row.className='line';row.textContent=line;screen.appendChild(row);if(i===lines.length-1)timer.push(setTimeout(()=>{app.style.display='none';reveal.style.display='block'},850));},i*850)));}
-function restart(){clearTimers();screen.textContent='';['Sistema de demonstração pronto.','Nenhum dispositivo está sendo acessado.','Aguardando comando...'].forEach(t=>{const d=document.createElement('div');d.className='line';d.textContent=t;screen.appendChild(d)});start.disabled=false;reveal.style.display='none';app.style.display='block'}
-start.addEventListener('click',run);reset.addEventListener('click',restart);document.getElementById('again').addEventListener('click',restart);
-</script>
-</body>
-</html>
+const screen=document.getElementById('screen'),start=document.getElementById('start'),reset=document.getElementById('reset'),status=document.getElementById('status');
+const lines=['Inicializando interface visual...','Carregando módulos fictícios [OK]','Verificando conexão de demonstração [OK]','Executando sequência de efeitos...','Acesso simulado em andamento...','ALERTA: SIMULAÇÃO CONCLUÍDA'];
+let timers=[];
+function stop(){timers.forEach(clearTimeout);timers=[];if('speechSynthesis'in window)speechSynthesis.cancel()}
+function beep(){try{const ctx=new(window.AudioContext||window.webkitAudioContext)();[660,880,660].forEach((hz,i)=>{const o=ctx.createOscillator(),g=ctx.createGain();o.type='square';o.frequency.value=hz;g.gain.setValueAtTime(.0001,ctx.currentTime+i*.22);g.gain.exponentialRampToValueAtTime(.12,ctx.currentTime+i*.22+.025);g.gain.exponentialRampToValueAtTime(.0001,ctx.currentTime+i*.22+.16);o.connect(g);g.connect(ctx.destination);o.start(ctx.currentTime+i*.22);o.stop(ctx.currentTime+i*.22+.17)});setTimeout(()=>ctx.close(),1300)}catch(e){}}
+function speak(){if(!('speechSynthesis'in window))return;const msg=new SpeechSynthesisUtterance('Você foi hackeado! Você foi baleado!');msg.lang='pt-BR';msg.rate=.88;msg.pitch=.65;msg.volume=1;const voices=speechSynthesis.getVoices();const voice=voices.find(v=>v.lang.toLowerCase().startsWith('pt-br'));if(voice)msg.voice=voice;speechSynthesis.speak(msg)}
+function run(){stop();start.disabled=true;status.textContent='EXECUTANDO';screen.textContent='';lines.forEach((line,i)=>timers.push(setTimeout(()=>{const d=document.createElement('div');d.className='line';d.textContent=line;screen.appendChild(d);if(i===lines.length-1){status.textContent='ALERTA';beep();speak();}},i*850)))}
+function restart(){stop();screen.textContent='';['Sistema de demonstração pronto.','Aguardando comando...'].forEach(t=>{const d=document.createElement('div');d.className='line';d.textContent=t;screen.appendChild(d)});start.disabled=false;status.textContent='AGUARDANDO'}
+start.addEventListener('click',run);reset.addEventListener('click',restart);
+</script></body></html>
